@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" fill="none">
+  <defs>
+    <linearGradient id="tbGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F4CFF" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="tbAccent" x1="10" y1="30" x2="38" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B00" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="48" height="48" rx="14" fill="url(#tbGrad)" />
+  <path d="M12 33C16 21 32 21 36 33" stroke="url(#tbAccent)" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M16 17H32M24 17V35" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="37" cy="14" r="3" fill="#FF6B00" />
+  <text x="62" y="28" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Talent<tspan fill="#0F4CFF">Bridge</tspan></text>
+  <text x="63" y="42" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#64748B">INTERNSHIP PORTAL</text>
+</svg>

@@ -1,0 +1,545 @@
+{
+  "auditDate": "2026-06-19T11:24:46.807Z",
+  "serverDir": "C:\\Users\\naruj\\OneDrive\\Documents\\Internship Management System\\server",
+  "resumesDir": "C:\\Users\\naruj\\OneDrive\\Documents\\Internship Management System\\server\\uploads\\resumes",
+  "filesOnDisk": [],
+  "totalStudents": 28,
+  "valid": [],
+  "invalid": [
+    {
+      "studentId": "6a3523ce928b28abf6e351c1",
+      "userId": "6a3523cd928b28abf6e351bd",
+      "name": "new user",
+      "email": "hari@gmail.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "/uploads/resumes/Website Review Report.pdf",
+        "userResumeUrl": "/uploads/resumes/Website Review Report.pdf",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "Website Review Report.pdf",
+        "absolutePath": "C:\\Users\\naruj\\OneDrive\\Documents\\Internship Management System\\server\\uploads\\resumes\\Website Review Report.pdf",
+        "fileExists": false
+      },
+      "action": "RE-UPLOAD REQUIRED — path in DB but file missing on disk",
+      "fixed": true
+    }
+  ],
+  "noResume": [
+    {
+      "studentId": "6a267d453f405c4e04d30a5f",
+      "userId": "6a267d433f405c4e04d30a5b",
+      "name": "hari",
+      "email": "hari@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2686743f405c4e04d452b6",
+      "userId": "6a2686733f405c4e04d452b2",
+      "name": "puneeth",
+      "email": "puneeth@gmail.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a27031bf0e193742b2f8c0a",
+      "userId": "6a27031af0e193742b2f8c06",
+      "name": "Jagadeesh Naru",
+      "email": "narujagadeesh2006@gmail.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b2cf5802a2d28dd13a",
+      "userId": "6a2806b1cf5802a2d28dd137",
+      "name": "Deepika Student 1",
+      "email": "deepika.student1@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b3cf5802a2d28dd143",
+      "userId": "6a2806b2cf5802a2d28dd140",
+      "name": "Deepika Student 2",
+      "email": "deepika.student2@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b3cf5802a2d28dd14c",
+      "userId": "6a2806b3cf5802a2d28dd149",
+      "name": "Deepika Student 3",
+      "email": "deepika.student3@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b3cf5802a2d28dd155",
+      "userId": "6a2806b3cf5802a2d28dd152",
+      "name": "Deepika Student 4",
+      "email": "deepika.student4@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b4cf5802a2d28dd15e",
+      "userId": "6a2806b3cf5802a2d28dd15b",
+      "name": "Deepika Student 5",
+      "email": "deepika.student5@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b4cf5802a2d28dd167",
+      "userId": "6a2806b4cf5802a2d28dd164",
+      "name": "Deepika Student 6",
+      "email": "deepika.student6@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b4cf5802a2d28dd170",
+      "userId": "6a2806b4cf5802a2d28dd16d",
+      "name": "Deepika Student 7",
+      "email": "deepika.student7@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b5cf5802a2d28dd179",
+      "userId": "6a2806b4cf5802a2d28dd176",
+      "name": "Deepika Student 8",
+      "email": "deepika.student8@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b5cf5802a2d28dd182",
+      "userId": "6a2806b5cf5802a2d28dd17f",
+      "name": "Deepika Student 9",
+      "email": "deepika.student9@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b5cf5802a2d28dd18b",
+      "userId": "6a2806b5cf5802a2d28dd188",
+      "name": "Deepika Student 10",
+      "email": "deepika.student10@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b6cf5802a2d28dd194",
+      "userId": "6a2806b5cf5802a2d28dd191",
+      "name": "Punith Student 1",
+      "email": "punith.student1@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b6cf5802a2d28dd19d",
+      "userId": "6a2806b6cf5802a2d28dd19a",
+      "name": "Punith Student 2",
+      "email": "punith.student2@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b6cf5802a2d28dd1a6",
+      "userId": "6a2806b6cf5802a2d28dd1a3",
+      "name": "Punith Student 3",
+      "email": "punith.student3@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b7cf5802a2d28dd1af",
+      "userId": "6a2806b6cf5802a2d28dd1ac",
+      "name": "Punith Student 4",
+      "email": "punith.student4@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b7cf5802a2d28dd1b8",
+      "userId": "6a2806b7cf5802a2d28dd1b5",
+      "name": "Punith Student 5",
+      "email": "punith.student5@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b7cf5802a2d28dd1c1",
+      "userId": "6a2806b7cf5802a2d28dd1be",
+      "name": "Punith Student 6",
+      "email": "punith.student6@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b8cf5802a2d28dd1ca",
+      "userId": "6a2806b7cf5802a2d28dd1c7",
+      "name": "Punith Student 7",
+      "email": "punith.student7@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b8cf5802a2d28dd1d3",
+      "userId": "6a2806b8cf5802a2d28dd1d0",
+      "name": "Punith Student 8",
+      "email": "punith.student8@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b8cf5802a2d28dd1dc",
+      "userId": "6a2806b8cf5802a2d28dd1d9",
+      "name": "Punith Student 9",
+      "email": "punith.student9@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2806b9cf5802a2d28dd1e5",
+      "userId": "6a2806b8cf5802a2d28dd1e2",
+      "name": "Punith Student 10",
+      "email": "punith.student10@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2835f565f416eac34f2fdd",
+      "userId": "6a2835f465f416eac34f2fd9",
+      "name": "Mohammed Rehan Kandakur",
+      "email": "rehearn@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a2feb9f98fa7e7fad76be24",
+      "userId": "6a2feb9d98fa7e7fad76be20",
+      "name": "karthik",
+      "email": "karthik@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a35132f57f460b08cc93b40",
+      "userId": "6a35132d57f460b08cc93b3c",
+      "name": "hero",
+      "email": "hero@example.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    },
+    {
+      "studentId": "6a351b5041d9e55132faf898",
+      "userId": "6a351b4f41d9e55132faf894",
+      "name": "hero",
+      "email": "hero@gmail.com",
+      "db": {
+        "originalName": "",
+        "storedFileName": "",
+        "pathInDB": "",
+        "userResumeUrl": "",
+        "uploadedAt": null
+      },
+      "server": {
+        "effectiveFileName": "",
+        "absolutePath": "",
+        "fileExists": false
+      },
+      "action": "none — no resume record"
+    }
+  ]
+}
